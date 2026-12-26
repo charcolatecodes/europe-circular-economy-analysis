@@ -19,7 +19,7 @@ Europe tracks recycling through dedicated outcome rates. Reuse has no equivalent
 
 ![Dashboard overview](dashboard/dashboard_overview.png)
 
-The dashboard is built from `data/countries_only.csv`, the cleaned dataset exported from the Python notebook.
+The dashboard is built from `data/circular_economy.csv`, the cleaned dataset exported from the Python notebook.
 
 ## Data sources (Eurostat)
 
@@ -39,7 +39,7 @@ Coverage differs by indicator, but all 27 EU member states have all three, so cr
 2. **Clean:** reshaped from wide to long format, filtered to 2015-2024, filtered to a single category per indicator (total packaging, percentage of employment), and handled missing values.
 3. **Store and query:** loaded into SQLite and wrote SQL (window functions such as `RANK()` and `LAG()`) for rank gaps, year-on-year change and country comparisons. The queries are in the notebook, in the section "SQL analysis".
 4. **Explore:** trends, correlation and scatter plots in Python.
-5. **Visualise:** exported the cleaned data to `countries_only.csv` and built an interactive Power BI dashboard from it.
+5. **Visualise:** exported the cleaned data to `circular_economy.csv` and built an interactive Power BI dashboard from it.
 6. **Report:** short policy-style brief.
 
 ## Example query: year-on-year change in recycling rate
@@ -84,7 +84,7 @@ Lithuania's 2016 increase and Poland's 2023 decrease coincide with breaks in the
 pip install -r requirements.txt
 ```
 
-Then run the notebook in `notebooks/` from top to bottom. The Power BI file (`.pbix`) needs Power BI Desktop, which is free.
+Then run the notebook in `notebooks/` from top to bottom. The Power BI file (`.pbix`) needs Power BI Desktop.
 
 ## Tools
 
